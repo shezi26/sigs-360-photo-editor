@@ -1,7 +1,9 @@
 Sigs 360, terms of use
 Copyright (c) 2026 Shahzaib. All rights reserved.
 
-You may download Sigs 360 and use it free of charge, for private and business work. Photos you edit with it stay yours.
+You may download Sigs 360 and use it free of charge for personal use. Photos you edit with it stay yours.
+
+Business use is not included. That means use in or for a company, and work you are paid for, such as photos for clients. For business use, ask Shahzaib for permission first: https://github.com/shezi26/sigs-360-photo-editor/issues
 
 You may not sell it, offer it as your own, change it, or take it apart to get at its source code, except where the law allows this. To share it, please share the link to the official page.
 

@@ -4,7 +4,7 @@
 
 Remove tripods and objects from 360 photos, change the sky, blur faces, and add text, north symbols, plot lines and logos. Everything runs on your own PC, without internet and without an account.
 
-**[Download Sigs 360 for Windows](https://github.com/shezi26/sigs-360-photo-editor/releases/latest/download/Sigs-360.exe)** (124 MB, Windows 10 or 11, 64-bit, free) or [see the web page](https://shezi26.github.io/sigs-360-photo-editor/) with before and after pictures.
+**[Download Sigs 360 for Windows](https://github.com/shezi26/sigs-360-photo-editor/releases/latest/download/Sigs-360.exe)** (124 MB, Windows 10 or 11, 64-bit, free for personal use) or [see the web page](https://shezi26.github.io/sigs-360-photo-editor/) with before and after pictures.
 
 ## Remover tool
 - **Remove something:** paint over an object and its shadow and press Enter. A small built-in AI model fills the spot, and a second step rebuilds the texture from the real photo.
@@ -37,6 +37,6 @@ Windows may say "Windows protected your PC", because the program is new and sign
 Something missing or not working? [Open an issue](https://github.com/shezi26/sigs-360-photo-editor/issues).
 
 ## Terms
-Sigs 360 is closed source and free to use, see [LICENSE.txt](LICENSE.txt). This repository holds the web page and the downloads, not the source code. Parts made by others are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
+Sigs 360 is closed source and free for personal use. Business use, which includes paid work for clients, needs permission first: [ask here](https://github.com/shezi26/sigs-360-photo-editor/issues). See the full [terms](LICENSE.txt). This repository holds the web page and the downloads, not the source code. Parts made by others are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 Made by Shahzaib. Photo by Timothy Oldfield on Unsplash.

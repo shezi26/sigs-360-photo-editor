@@ -4,7 +4,7 @@
 
 Remove tripods and objects from 360 photos, change the sky, blur faces, and add text, north symbols, plot lines and logos. Everything runs on your own PC, without internet and without an account.
 
-**The download for Windows is being uploaded and will be available shortly** (124 MB, Windows 10 or 11, 64-bit, free) or [see the web page](https://shezi26.github.io/sigs-360-photo-editor/) with before and after pictures.
+**[Download Sigs 360 for Windows](https://github.com/shezi26/sigs-360-photo-editor/releases/latest/download/Sigs-360.exe)** (124 MB, Windows 10 or 11, 64-bit, free) or [see the web page](https://shezi26.github.io/sigs-360-photo-editor/) with before and after pictures.
 
 ## Remover tool
 - **Remove something:** paint over an object and its shadow and press Enter. A small built-in AI model fills the spot, and a second step rebuilds the texture from the real photo.

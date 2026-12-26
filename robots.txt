@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shezi26.github.io/sigs-360-photo-editor/sitemap.xml

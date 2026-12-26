@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="56" fill="#2d2d80"/>
+  <g fill="none" stroke-width="28">
+    <!-- the 360 ring: sky blue, with one green quarter -->
+    <path stroke="#35b3f1" d="M211.1 115A84 84 0 1 0 115 211.1"/>
+    <path stroke="#1fc266" d="M141 211.1A84 84 0 0 0 211.1 141"/>
+  </g>
+  <!-- compass needle -->
+  <path fill="#ffffff" d="M177 79L148 148L108 108Z"/>
+  <path fill="#9aa9e6" d="M79 177L148 148L108 108Z"/>
+</svg>
